@@ -1,16 +1,16 @@
 {
   "source": "https://nrtv-production.up.railway.app/",
-  "scraped_at": "2026-12-09T03:58:42+02:00",
+  "scraped_at": "2026-12-10T10:56:05+02:00",
   "synagogue": "בית כנסת נווה רחמים",
   "date": {
-    "gregorian": "2026-12-09",
-    "weekday": "יום רביעי",
-    "hebrew": "29 בכסלו 5787"
+    "gregorian": "2026-12-10",
+    "weekday": "יום חמישי",
+    "hebrew": "30 בכסלו 5787"
   },
   "next_minyan": {
-    "name": "שחרית מניין א׳ (הנץ)",
-    "time": "06:30",
-    "countdown": "בעוד 02:32:03"
+    "name": "מנחה",
+    "time": "16:18",
+    "countdown": "בעוד 05:22:40"
   },
   "announcements": [
     "אין להביא גניזה לבית הכנסת!",
@@ -19,11 +19,11 @@
   "selichot": [],
   "prayers": {
     "chol": {
-      "day_label": "יום רביעי",
+      "day_label": "יום חמישי",
       "items": [
         {
           "name": "שחרית מניין א׳ (הנץ)",
-          "time": "06:30"
+          "time": "06:31"
         },
         {
           "name": "שחרית מניין ב׳",
@@ -68,7 +68,7 @@
   "day_times": [
     {
       "name": "עלות השחר",
-      "time": "05:12"
+      "time": "05:13"
     },
     {
       "name": "הנץ החמה",
@@ -84,7 +84,7 @@
     },
     {
       "name": "סו״ז תפילה",
-      "time": "09:52"
+      "time": "09:53"
     },
     {
       "name": "חצות היום",
@@ -132,5 +132,5 @@
   "_meta": {
     "rendered_html_bytes": 18287
   },
-  "times_changed_at": "2026-12-08T17:44:40+02:00"
+  "times_changed_at": "2026-12-10T10:56:05+02:00"
 }
