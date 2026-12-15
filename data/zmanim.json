@@ -1,16 +1,16 @@
 {
   "source": "https://nrtv-production.up.railway.app/",
-  "scraped_at": "2026-12-14T23:18:51+02:00",
+  "scraped_at": "2026-12-15T21:42:26+02:00",
   "synagogue": "בית כנסת נווה רחמים",
   "date": {
-    "gregorian": "2026-12-14",
-    "weekday": "יום שני",
-    "hebrew": "4 בטבת 5787"
+    "gregorian": "2026-12-15",
+    "weekday": "יום שלישי",
+    "hebrew": "5 בטבת 5787"
   },
   "next_minyan": {
     "name": "שחרית מניין א׳ (הנץ)",
     "time": "06:34",
-    "countdown": "בעוד 07:15:54"
+    "countdown": "בעוד 08:52:20"
   },
   "announcements": [
     "אין להביא גניזה לבית הכנסת!",
@@ -19,7 +19,7 @@
   "selichot": [],
   "prayers": {
     "chol": {
-      "day_label": "יום שני",
+      "day_label": "יום שלישי",
       "items": [
         {
           "name": "שחרית מניין א׳ (הנץ)",
@@ -68,11 +68,11 @@
   "day_times": [
     {
       "name": "עלות השחר",
-      "time": "05:15"
+      "time": "05:16"
     },
     {
       "name": "הנץ החמה",
-      "time": "06:33"
+      "time": "06:34"
     },
     {
       "name": "סוזק״ש מג״א",
@@ -84,15 +84,15 @@
     },
     {
       "name": "סו״ז תפילה",
-      "time": "09:55"
+      "time": "09:56"
     },
     {
       "name": "חצות היום",
-      "time": "11:36"
+      "time": "11:37"
     },
     {
       "name": "מנחה גדולה",
-      "time": "12:01"
+      "time": "12:02"
     },
     {
       "name": "שקיעת החמה",
@@ -130,7 +130,7 @@
     }
   ],
   "_meta": {
-    "rendered_html_bytes": 18284
+    "rendered_html_bytes": 18286
   },
   "times_changed_at": "2026-12-14T23:18:51+02:00"
 }
