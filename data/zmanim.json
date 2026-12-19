@@ -1,6 +1,6 @@
 {
   "source": "https://nrtv-production.up.railway.app/",
-  "scraped_at": "2026-12-19T16:25:33+02:00",
+  "scraped_at": "2026-12-19T21:55:16+02:00",
   "synagogue": "בית כנסת נווה רחמים",
   "date": {
     "gregorian": "2026-12-19",
@@ -8,9 +8,9 @@
     "hebrew": "9 בטבת 5787"
   },
   "next_minyan": {
-    "name": "ערבית מוצ״ש",
-    "time": "17:11",
-    "countdown": "בעוד 00:46:22"
+    "name": "הדלקת נרות",
+    "time": "16:20",
+    "countdown": "בעוד 138:25:40"
   },
   "announcements": [
     "אין להביא גניזה לבית הכנסת!",
