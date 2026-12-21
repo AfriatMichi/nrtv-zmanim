@@ -1,6 +1,6 @@
 {
   "source": "https://nrtv-production.up.railway.app/",
-  "scraped_at": "2026-12-21T07:58:04+02:00",
+  "scraped_at": "2026-12-21T20:01:38+02:00",
   "synagogue": "בית כנסת נווה רחמים",
   "date": {
     "gregorian": "2026-12-21",
@@ -8,9 +8,9 @@
     "hebrew": "11 בטבת 5787"
   },
   "next_minyan": {
-    "name": "שחרית מניין ב׳",
-    "time": "08:15",
-    "countdown": "בעוד 00:17:41"
+    "name": "שחרית מניין א׳ (הנץ)",
+    "time": "06:38",
+    "countdown": "בעוד 10:37:07"
   },
   "announcements": [
     "אין להביא גניזה לבית הכנסת!",
@@ -130,7 +130,7 @@
     }
   ],
   "_meta": {
-    "rendered_html_bytes": 18286
+    "rendered_html_bytes": 18285
   },
   "times_changed_at": "2026-12-21T07:58:04+02:00"
 }
