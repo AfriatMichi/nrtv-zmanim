@@ -1,16 +1,16 @@
 {
   "source": "https://nrtv-production.up.railway.app/",
-  "scraped_at": "2027-01-01T15:01:01+02:00",
+  "scraped_at": "2027-01-02T00:22:51+02:00",
   "synagogue": "בית כנסת נווה רחמים",
   "date": {
-    "gregorian": "2027-01-01",
-    "weekday": "יום שישי",
-    "hebrew": "22 בטבת 5787"
+    "gregorian": "2027-01-02",
+    "weekday": "יום שבת",
+    "hebrew": "23 בטבת 5787"
   },
   "next_minyan": {
-    "name": "הדלקת נרות",
-    "time": "16:28",
-    "countdown": "בעוד 01:27:54"
+    "name": "שחרית ומוסף",
+    "time": "07:30",
+    "countdown": "בעוד 07:08:04"
   },
   "announcements": [
     "אין להביא גניזה לבית הכנסת!",
@@ -96,7 +96,7 @@
     },
     {
       "name": "מנחה גדולה",
-      "time": "12:10"
+      "time": "12:11"
     },
     {
       "name": "שקיעת החמה",
